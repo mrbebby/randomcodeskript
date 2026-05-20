@@ -1,0 +1,9 @@
+command /fixattributesall:
+  permission: op
+  trigger:
+    loop all players:
+      set loop-player's max health attribute to 20
+      set loop-player's movement speed attribute to 0.1
+      set loop-player's step height attribute to 0.6
+      set loop-player's 
+      set loop-player's 
